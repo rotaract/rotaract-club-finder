@@ -28,7 +28,7 @@
 		"http-interop/http-factory-guzzle": "^1.2.0"
 	},
 	"require-dev": {
-		"wp-cli/wp-cli-bundle": "^v2.9.0",
+		"wp-cli/wp-cli-bundle": "^v3.0.1",
 		"wp-coding-standards/wpcs": "^3.0.1",
 		"phpcompatibility/php-compatibility": "^9.3.5"
 	},
